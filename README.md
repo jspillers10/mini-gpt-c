@@ -6,7 +6,7 @@ A character-level GPT implemented from scratch in C. No dependencies beyond the 
 
 Trains a small transformer language model on a plain-text file, one character at a time, then generates new text samples from the learned distribution.
 
-The full training and inference loop is in a single file — `gpt.c` — including:
+The full training and inference loop is in a single file - `gpt.c` - including:
 
 - XORShift64 PRNG + Box-Muller sampling
 - Character-level tokenizer with a BOS token
